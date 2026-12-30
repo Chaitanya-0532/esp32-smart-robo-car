@@ -1,0 +1,24 @@
+# Arduino / ESP32 Build Artifacts
+build/
+.pio/
+*.bin
+*.elf
+*.hex
+*.map
+*.partitions.bin
+*.bootloader.bin
+
+# Secrets & Environment Files
+secrets.h
+**/secrets.h
+*.env
+.env*
+
+# IDE & OS Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.tmp
+*.bak
